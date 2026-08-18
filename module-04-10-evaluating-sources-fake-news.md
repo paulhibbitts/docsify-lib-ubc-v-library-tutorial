@@ -1,8 +1,6 @@
 # Evaluating Sources: Fake News
 
-![26656686436_0df1113d32_o (1).jpg](26656686436_0df1113d32_o-(1)
-
--1.jpg)
+![26656686436_0df1113d32_o (1).jpg](images/26656686436_0df1113d32_o-1--1-3.jpg)
 
 ### Evaluating Sources: Fake news
 

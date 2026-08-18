@@ -1,8 +1,6 @@
 # Finding Sources - Advanced: Backward Chaining
 
-![26656686436_0df1113d32_o (1).jpg](26656686436_0df1113d32_o-(1)
-
--2.jpg)
+![26656686436_0df1113d32_o (1).jpg](images/26656686436_0df1113d32_o-1--2-2.jpg)
 
 ### Backward Chaining
 

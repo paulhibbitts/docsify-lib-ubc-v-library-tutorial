@@ -1,8 +1,6 @@
 # Evaluating Sources: Why do We Evaluate Sources?
 
-**![fitzhall-couches-studyrooms-8 (1)-1.jpg](fitzhall-couches-studyrooms-8-(1)
-
--1.jpg)**
+**![fitzhall-couches-studyrooms-8 (1)-1.jpg](images/fitzhall-couches-studyrooms-8-1--1-3.jpg)**
 
 ---
 

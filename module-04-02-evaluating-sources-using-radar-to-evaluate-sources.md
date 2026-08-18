@@ -1,8 +1,6 @@
 # Evaluating Sources: Using RADAR to Evaluate Sources
 
-**![49206197081_7732743734_c (1).jpg](49206197081_7732743734_c-(1)
-
-.jpg)**
+**![49206197081_7732743734_c (1).jpg](images/49206197081_7732743734_c-1--2.jpg)**
 
 ---
 

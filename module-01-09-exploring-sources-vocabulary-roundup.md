@@ -1,8 +1,6 @@
 # Exploring Sources: Vocabulary Roundup
 
-**![26785496481_7a0f6c68b8_o (1).jpg](26785496481_7a0f6c68b8_o-(1)
-
-.jpg)**
+**![26785496481_7a0f6c68b8_o (1).jpg](images/26785496481_7a0f6c68b8_o-1-.jpg)**
 
 ---
 

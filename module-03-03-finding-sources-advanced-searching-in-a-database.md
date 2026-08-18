@@ -1,8 +1,6 @@
 # Finding Sources - Advanced: Searching in a Database
 
-![fitzhall-couches-studyrooms-8 (1)-1.jpg](fitzhall-couches-studyrooms-8-(1)
-
--1.jpg)
+![fitzhall-couches-studyrooms-8 (1)-1.jpg](images/fitzhall-couches-studyrooms-8-1--1-2.jpg)
 
 ### Searching in a Database
 

@@ -1,8 +1,6 @@
 # Evaluating Sources: Evaluating Sources Using Date (or Currency)
 
-**![49206151846_925362651b_c (1).jpg](49206151846_925362651b_c-(1)
-
--1.jpg)**
+**![49206151846_925362651b_c (1).jpg](images/49206151846_925362651b_c-1--1.jpg)**
 
 ---
 

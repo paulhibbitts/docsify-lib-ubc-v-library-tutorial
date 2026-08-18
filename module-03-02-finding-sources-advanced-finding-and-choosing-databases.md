@@ -1,8 +1,6 @@
 # Finding Sources - Advanced: Finding and Choosing Databases
 
-![26409914310_4c3e709163_c (1).jpg](26409914310_4c3e709163_c-(1)
-
-.jpg)
+![26409914310_4c3e709163_c (1).jpg](images/26409914310_4c3e709163_c-1--2.jpg)
 
 ### Databases
 

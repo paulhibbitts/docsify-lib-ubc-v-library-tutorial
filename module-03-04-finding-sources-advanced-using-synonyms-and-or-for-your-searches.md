@@ -1,8 +1,6 @@
 # Finding Sources - Advanced: Using Synonyms and OR for your Searches
 
-![library intro page2a (1)-1.jpg](library-intro-page2a-(1)
-
--1.jpg)
+![library intro page2a (1)-1.jpg](images/library-intro-page2a-1--1.jpg)
 
 ### Using Synonyms and OR for your Searches
 

@@ -1,8 +1,6 @@
 # Finding Sources - Advanced: Vocabulary Roundup
 
-![26656686436_0df1113d32_o (1)-2.jpg](26656686436_0df1113d32_o-(1)
-
--2.jpg)
+![26656686436_0df1113d32_o (1)-2.jpg](images/26656686436_0df1113d32_o-1--2-3.jpg)
 
 ### Vocabulary Roundup
 

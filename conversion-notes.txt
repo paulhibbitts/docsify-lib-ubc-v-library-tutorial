@@ -15,7 +15,7 @@ Structure
   Modules:    5
   Wiki pages: 77
   Pages created: 44
-  Images: 116 downloaded and included in ZIP
+  Images: 82 downloaded and included in ZIP; 1 failed (see warnings)
 
 Dropped Content
 ---------------
@@ -39,6 +39,10 @@ Conversion Settings
   Image download:  downloaded and bundled in ZIP
   Numbered titles: cleaned up (leading numbering stripped)
   Sidebar:         _sidebar.md generated automatically (always included)
+
+Warnings
+--------
+  [warn] Image download failed: https://canvas.ubc.ca/courses/63098/files/8684565/preview
 
 Known Limitations
 -----------------

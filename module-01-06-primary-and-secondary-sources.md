@@ -8,7 +8,7 @@
 
 The following video explains the difference between **primary** and **secondary** sources. Answer the worksheet questions below when you're finished.
 
-**Please note this video is from Co-operative Library Instruction Project, not UBC Library. Some of the content may be specific to the Co-operative Library Instruction Project.*
+*\*Please note this video is from Co-operative Library Instruction Project, not UBC Library. Some of the content may be specific to the Co-operative Library Instruction Project.*
 
 ---
 

@@ -1,4 +1,15 @@
 - [Home](home)
+- **Module 1: Introduction to UBCV Library**
+  - [Welcome and Introduction to the Library](home-01-welcome-and-introduction-to-the-library)
+  - [Library Introduction: Vocabulary](home-02-library-introduction-vocabulary)
+  - [Library Introduction: The Website](home-03-library-introduction-the-website)
+  - [Library Introduction: Finding a Book](home-04-library-introduction-finding-a-book)
+  - [Library Introduction: Reading a Call Number](home-05-library-introduction-reading-a-call-number)
+  - [Library Introduction: Getting Library Materials](home-06-library-introduction-getting-library-materials)
+  - [Library Introduction: Who are Librarians](home-07-library-introduction-who-are-librarians)
+  - [Library Introduction: Academic Resources](home-08-library-introduction-academic-resources)
+  - [Library Introduction: Vocabulary Definitions](home-09-library-introduction-vocabulary-definitions)
+  - [Library Introduction: Vocab Roundup](home-10-library-introduction-vocab-roundup)
 - **Module 2: Exploring Sources**
   - [Introduction and Welcome to Exploring Sources](module-01-01-introduction-and-welcome-to-exploring-sources)
   - [Exploring Sources: Vocabulary](module-01-02-exploring-sources-vocabulary)

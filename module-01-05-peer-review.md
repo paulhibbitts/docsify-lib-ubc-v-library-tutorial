@@ -10,7 +10,7 @@ What it means for a source to be academic or scholarly can be tricky to define. 
 
 This means that for an article to be published, it goes through a **rigorous process of reviewing**, editing, and revising. To understand the process a little more, **watch the following video**. Then answer the reflection questions below.
 
-**Please note this video is from Western University, not UBC Library. Some of the content may be specific to Western University.*
+*\*Please note this video is from Western University, not UBC Library. Some of the content may be specific to Western University.*
 
 ---
 

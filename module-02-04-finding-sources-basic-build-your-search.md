@@ -27,7 +27,7 @@ Research question: What are the effects of fracking on climate change in British
 - effects
 - British Columbia
 
-1. Combine those using AND*
+1. Combine those using AND\*
 
 - Fracking AND climate change AND effects AND British Columbia
 
@@ -35,7 +35,7 @@ Research question: What are the effects of fracking on climate change in British
 
 - Fracking AND “climate change” AND effects AND “British Columbia”
 
-* This is where you wonder whether the AND needs to be in capital letters, and the answer is typically yes. Officially, in Summon it will understand your search without the AND being in capitals, but in many other library search tools it really matters that the AND is in capitals. It works either way in Summon, so it is a good chance to get familiar with using this.
+\* This is where you wonder whether the AND needs to be in capital letters, and the answer is typically yes. Officially, in Summon it will understand your search without the AND being in capitals, but in many other library search tools it really matters that the AND is in capitals. It works either way in Summon, so it is a good chance to get familiar with using this.
 
 ---
 

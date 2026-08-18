@@ -14,7 +14,7 @@ Structure
 ---------
   Modules:    5
   Wiki pages: 77
-  Pages created: 44
+  Pages created: 54
   Images: 82 downloaded and included in ZIP; 1 failed (see warnings)
 
 Dropped Content
